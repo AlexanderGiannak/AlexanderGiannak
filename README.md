@@ -21,7 +21,7 @@
 </p>
 
 <!-- gittree:start -->
-<p align="center"><b>539</b> contributions · <b>87</b> active days · 🔥 <b>4</b>-day streak · <b>66</b> PRs merged this year · ⭐ <b>4</b> stars · ❄️ winter</p>
+<p align="center"><b>539</b> contributions · <b>87</b> active days · ☁️ no streak right now · <b>66</b> PRs merged this year · ⭐ <b>4</b> stars · ❄️ winter</p>
 <p align="center"><img src="assets/tree-languages.svg" width="100%" alt="Limbs by language: JavaScript 44%, TypeScript 39%, Python 10%, C++ 8%"></p>
 <!-- gittree:end -->
 
